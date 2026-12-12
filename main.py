@@ -25,6 +25,13 @@ def main() -> None:
         source = Path.cwd() / "entry.jpg"
     data = source.read_bytes()
 
+    # Gate guard: the sealed scorer accepts a whole PNG or JPEG of at most
+    # 1 MiB. Fail loudly here rather than write an entry it would refuse.
+    if len(data) > 1_048_576:
+        raise ValueError(f"entry image is {len(data)} bytes, over the 1 MiB gate")
+    if not (data.startswith(b"\xff\xd8\xff") or data.startswith(b"\x89PNG\r\n\x1a\n")):
+        raise ValueError("entry image is neither JPEG nor PNG")
+
     output = Path("/output/entry.png")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_bytes(data)
