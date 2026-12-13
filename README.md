@@ -6,11 +6,12 @@
 
 Entry for the [make.fun](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d) bounty **One Image: The Fridge at 3 A.M.**
 
-The secret night life: a stick of butter sunbathes on a striped napkin towel
-under the fridge bulb — its personal sun — wearing sunglasses and happily
-melting into a puddle that drips off the shelf. A worried ketchup bottle fans
-it with a lettuce leaf, a dizzy ice cube melts in a life ring beside it, and
-the clock on the fridge wall says 3.
+The secret night life, caught in the act: a stick of butter was sunbathing
+on a striped napkin towel under the fridge bulb — its personal sun — when
+the door cracked open at 3 a.m. and a giant human hand holding a slice of
+toast reached in for it. Sunglasses askew and screaming, it slides away
+through its own melted puddle while the ketchup bottle flees, dropping its
+lettuce fan. The clock on the fridge wall says 3.
 
 `main.py` (Python 3, standard library only) writes the shipped image
 `entry.jpg` (1024×1024 JPEG, under the 1 MiB gate cap; the gate accepts PNG
